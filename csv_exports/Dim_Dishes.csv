@@ -1,0 +1,13 @@
+dish_id,dish_name,food_type,cuisine,selling_price,ingredient_cost,prep_time_minutes,veg_nonveg
+1,Tarri Poha,Snack,Maharashtrian,30,9.0,3,Veg
+2,Saoji Chicken Roll,Fast Food,Maharashtrian,120,42.0,8,Non-Veg
+3,Vada Pav,Snack,Maharashtrian,25,8.0,2,Veg
+4,Pav Bhaji,Meal,Maharashtrian,100,35.0,10,Veg
+5,Veg Steamed Momos,Snack,Chinese-style,80,26.0,5,Veg
+6,Schezwan Noodles,Meal,Chinese-style,110,36.0,7,Veg
+7,Paneer Tikka Kathi Roll,Fast Food,North Indian,110,38.0,8,Veg
+8,Masala Dosa,Meal,South Indian,80,26.0,6,Veg
+9,Samosa Chaat,Snack,North Indian,50,16.0,4,Veg
+10,Kulhad Masala Chai,Beverage,North Indian,15,4.0,3,Veg
+11,Nagpur Orange Shake,Beverage,Dessert/Juice,60,20.0,4,Veg
+12,Matka Kulfi / Ice Gola,Dessert,Dessert/Juice,40,12.0,2,Veg

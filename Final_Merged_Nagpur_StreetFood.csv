@@ -1,0 +1,57 @@
+zone_id,time_slot,revenue,zone_name,zone_type
+1,07-10 Morning,23870125,Sitabuldi,market / commercial hub
+1,12-14 Lunch,21747082,Sitabuldi,market / commercial hub
+1,17-21 Evening,28341056,Sitabuldi,market / commercial hub
+1,21-23 Night,19561563,Sitabuldi,market / commercial hub
+2,07-10 Morning,12603554,Dharampeth,office / cafe / youth
+2,12-14 Lunch,19577514,Dharampeth,office / cafe / youth
+2,17-21 Evening,15442290,Dharampeth,office / cafe / youth
+2,21-23 Night,9798393,Dharampeth,office / cafe / youth
+3,07-10 Morning,16665597,Sadar,market / tourist
+3,12-14 Lunch,16678561,Sadar,market / tourist
+3,17-21 Evening,21786252,Sadar,market / tourist
+3,21-23 Night,14918287,Sadar,market / tourist
+4,07-10 Morning,18836409,Itwari,wholesale market / traditional
+4,12-14 Lunch,14078886,Itwari,wholesale market / traditional
+4,17-21 Evening,18851668,Itwari,wholesale market / traditional
+4,21-23 Night,12534497,Itwari,wholesale market / traditional
+5,07-10 Morning,11028056,Medical Square,hospital / student
+5,12-14 Lunch,15154940,Medical Square,hospital / student
+5,17-21 Evening,19345298,Medical Square,hospital / student
+5,21-23 Night,12384842,Medical Square,hospital / student
+6,07-10 Morning,11336729,Ramdaspeth,office / coaching / residential
+6,12-14 Lunch,16372470,Ramdaspeth,office / coaching / residential
+6,17-21 Evening,13927093,Ramdaspeth,office / coaching / residential
+6,21-23 Night,8885784,Ramdaspeth,office / coaching / residential
+7,07-10 Morning,7164490,Sakkardara,residential / family
+7,12-14 Lunch,7192954,Sakkardara,residential / family
+7,17-21 Evening,8635945,Sakkardara,residential / family
+7,21-23 Night,5748475,Sakkardara,residential / family
+8,07-10 Morning,10166424,Manish Nagar,residential / IT-office
+8,12-14 Lunch,14703922,Manish Nagar,residential / IT-office
+8,17-21 Evening,13584669,Manish Nagar,residential / IT-office
+8,21-23 Night,9031402,Manish Nagar,residential / IT-office
+9,07-10 Morning,10883159,Pratap Nagar,college / residential
+9,12-14 Lunch,13598459,Pratap Nagar,college / residential
+9,17-21 Evening,19114889,Pratap Nagar,college / residential
+9,21-23 Night,13607197,Pratap Nagar,college / residential
+10,07-10 Morning,23131267,Nagpur Railway Station area,transport hub
+10,12-14 Lunch,17782868,Nagpur Railway Station area,transport hub
+10,17-21 Evening,17775603,Nagpur Railway Station area,transport hub
+10,21-23 Night,23222777,Nagpur Railway Station area,transport hub
+11,07-10 Morning,9820054,Futala Lake,tourist / evening leisure
+11,12-14 Lunch,13123202,Futala Lake,tourist / evening leisure
+11,17-21 Evening,26106009,Futala Lake,tourist / evening leisure
+11,21-23 Night,19633108,Futala Lake,tourist / evening leisure
+12,07-10 Morning,21058362,Gandhibagh / Mahal,old city / traditional
+12,12-14 Lunch,15815226,Gandhibagh / Mahal,old city / traditional
+12,17-21 Evening,22770668,Gandhibagh / Mahal,old city / traditional
+12,21-23 Night,14110870,Gandhibagh / Mahal,old city / traditional
+13,07-10 Morning,11098153,Wardha Road / Khamla,office / commercial
+13,12-14 Lunch,17409006,Wardha Road / Khamla,office / commercial
+13,17-21 Evening,13580950,Wardha Road / Khamla,office / commercial
+13,21-23 Night,8658064,Wardha Road / Khamla,office / commercial
+14,07-10 Morning,15754231,Hingna / MIDC,industrial / worker zone
+14,12-14 Lunch,13571595,Hingna / MIDC,industrial / worker zone
+14,17-21 Evening,10163533,Hingna / MIDC,industrial / worker zone
+14,21-23 Night,6766149,Hingna / MIDC,industrial / worker zone

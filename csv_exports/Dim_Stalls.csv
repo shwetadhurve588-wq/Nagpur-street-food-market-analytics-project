@@ -1,0 +1,121 @@
+stall_id,zone_id,stall_name,opening_date,size,monthly_rent,staff_count
+1,1,Nagpur Stall #001,2025-01-01,Small (6x4 ft),27253,2
+2,1,Nagpur Stall #002,2025-01-01,Medium (8x6 ft),33141,3
+3,1,Nagpur Stall #003,2025-01-01,Small (6x4 ft),23279,2
+4,1,Nagpur Stall #004,2025-01-01,Small (6x4 ft),26830,2
+5,1,Nagpur Stall #005,2025-01-01,Medium (8x6 ft),33852,3
+6,1,Nagpur Stall #006,2025-01-01,Small (6x4 ft),27349,2
+7,1,Nagpur Stall #007,2025-01-01,Large Kiosk (10x8 ft),42411,4
+8,1,Nagpur Stall #008,2025-01-01,Small (6x4 ft),23417,2
+9,1,Nagpur Stall #009,2025-01-01,Small (6x4 ft),25123,2
+10,1,Nagpur Stall #010,2025-01-01,Medium (8x6 ft),31142,3
+11,2,Nagpur Stall #011,2025-01-01,Medium (8x6 ft),30156,3
+12,2,Nagpur Stall #012,2025-01-01,Small (6x4 ft),24331,2
+13,2,Nagpur Stall #013,2025-01-01,Medium (8x6 ft),34353,3
+14,2,Nagpur Stall #014,2025-01-01,Small (6x4 ft),25071,2
+15,2,Nagpur Stall #015,2025-01-01,Medium (8x6 ft),29551,3
+16,2,Nagpur Stall #016,2025-01-01,Medium (8x6 ft),30358,3
+17,2,Nagpur Stall #017,2025-01-01,Small (6x4 ft),27244,2
+18,2,Nagpur Stall #018,2025-01-01,Large Kiosk (10x8 ft),47775,4
+19,2,Nagpur Stall #019,2025-01-01,Small (6x4 ft),22988,2
+20,2,Nagpur Stall #020,2025-01-01,Medium (8x6 ft),32110,3
+21,3,Nagpur Stall #021,2025-01-01,Small (6x4 ft),14985,2
+22,3,Nagpur Stall #022,2025-01-01,Small (6x4 ft),16227,2
+23,3,Nagpur Stall #023,2025-01-01,Small (6x4 ft),15487,2
+24,3,Nagpur Stall #024,2025-01-01,Small (6x4 ft),15060,2
+25,3,Nagpur Stall #025,2025-01-01,Medium (8x6 ft),18270,3
+26,3,Nagpur Stall #026,2025-01-01,Large Kiosk (10x8 ft),28485,4
+27,3,Nagpur Stall #027,2025-01-01,Large Kiosk (10x8 ft),29132,4
+28,3,Nagpur Stall #028,2025-01-01,Medium (8x6 ft),21145,3
+29,3,Nagpur Stall #029,2025-01-01,Small (6x4 ft),14087,2
+30,3,Nagpur Stall #030,2025-01-01,Small (6x4 ft),14475,2
+31,4,Nagpur Stall #031,2025-01-01,Small (6x4 ft),23856,2
+32,4,Nagpur Stall #032,2025-01-01,Large Kiosk (10x8 ft),43710,4
+33,4,Nagpur Stall #033,2025-01-01,Small (6x4 ft),25213,2
+34,4,Nagpur Stall #034,2025-01-01,Small (6x4 ft),26510,2
+35,4,Nagpur Stall #035,2025-01-01,Small (6x4 ft),27434,2
+36,4,Nagpur Stall #036,2025-01-01,Medium (8x6 ft),30541,3
+37,4,Nagpur Stall #037,2025-01-01,Small (6x4 ft),26577,2
+38,4,Nagpur Stall #038,2025-01-01,Medium (8x6 ft),33988,3
+39,4,Nagpur Stall #039,2025-01-01,Medium (8x6 ft),29731,3
+40,4,Nagpur Stall #040,2025-01-01,Small (6x4 ft),23079,2
+41,5,Nagpur Stall #041,2025-01-01,Large Kiosk (10x8 ft),27665,4
+42,5,Nagpur Stall #042,2025-01-01,Small (6x4 ft),13690,2
+43,5,Nagpur Stall #043,2025-01-01,Small (6x4 ft),14475,2
+44,5,Nagpur Stall #044,2025-01-01,Medium (8x6 ft),20036,3
+45,5,Nagpur Stall #045,2025-01-01,Large Kiosk (10x8 ft),26849,4
+46,5,Nagpur Stall #046,2025-01-01,Small (6x4 ft),15639,2
+47,5,Nagpur Stall #047,2025-01-01,Medium (8x6 ft),19738,3
+48,5,Nagpur Stall #048,2025-01-01,Medium (8x6 ft),19475,3
+49,5,Nagpur Stall #049,2025-01-01,Medium (8x6 ft),19217,3
+50,5,Nagpur Stall #050,2025-01-01,Small (6x4 ft),13823,2
+51,6,Nagpur Stall #051,2025-01-01,Small (6x4 ft),25682,2
+52,6,Nagpur Stall #052,2025-01-01,Small (6x4 ft),25042,2
+53,6,Nagpur Stall #053,2025-01-01,Large Kiosk (10x8 ft),42743,4
+54,6,Nagpur Stall #054,2025-01-01,Medium (8x6 ft),34161,3
+55,6,Nagpur Stall #055,2025-01-01,Small (6x4 ft),22884,2
+56,6,Nagpur Stall #056,2025-01-01,Small (6x4 ft),23306,2
+57,6,Nagpur Stall #057,2025-01-01,Large Kiosk (10x8 ft),47773,4
+58,6,Nagpur Stall #058,2025-01-01,Medium (8x6 ft),34914,3
+59,6,Nagpur Stall #059,2025-01-01,Large Kiosk (10x8 ft),42179,4
+60,6,Nagpur Stall #060,2025-01-01,Large Kiosk (10x8 ft),45354,4
+61,7,Nagpur Stall #061,2025-01-01,Large Kiosk (10x8 ft),48564,4
+62,7,Nagpur Stall #062,2025-01-01,Small (6x4 ft),23050,2
+63,7,Nagpur Stall #063,2025-01-01,Small (6x4 ft),24635,2
+64,7,Nagpur Stall #064,2025-01-01,Large Kiosk (10x8 ft),48246,4
+65,7,Nagpur Stall #065,2025-01-01,Small (6x4 ft),25053,2
+66,7,Nagpur Stall #066,2025-01-01,Medium (8x6 ft),30693,3
+67,7,Nagpur Stall #067,2025-01-01,Small (6x4 ft),24188,2
+68,7,Nagpur Stall #068,2025-01-01,Large Kiosk (10x8 ft),43408,4
+69,7,Nagpur Stall #069,2025-01-01,Medium (8x6 ft),33819,3
+70,7,Nagpur Stall #070,2025-01-01,Small (6x4 ft),27358,2
+71,8,Nagpur Stall #071,2025-01-01,Large Kiosk (10x8 ft),42766,4
+72,8,Nagpur Stall #072,2025-01-01,Medium (8x6 ft),31205,3
+73,8,Nagpur Stall #073,2025-01-01,Small (6x4 ft),22684,2
+74,8,Nagpur Stall #074,2025-01-01,Medium (8x6 ft),32517,3
+75,8,Nagpur Stall #075,2025-01-01,Small (6x4 ft),23893,2
+76,8,Nagpur Stall #076,2025-01-01,Large Kiosk (10x8 ft),42656,4
+77,8,Nagpur Stall #077,2025-01-01,Small (6x4 ft),24947,2
+78,8,Nagpur Stall #078,2025-01-01,Large Kiosk (10x8 ft),42678,4
+79,8,Nagpur Stall #079,2025-01-01,Medium (8x6 ft),34200,3
+80,8,Nagpur Stall #080,2025-01-01,Small (6x4 ft),26141,2
+81,9,Nagpur Stall #081,2025-01-01,Small (6x4 ft),25661,2
+82,9,Nagpur Stall #082,2025-01-01,Medium (8x6 ft),32732,3
+83,9,Nagpur Stall #083,2025-01-01,Small (6x4 ft),26676,2
+84,9,Nagpur Stall #084,2025-01-01,Small (6x4 ft),23432,2
+85,9,Nagpur Stall #085,2025-01-01,Small (6x4 ft),25454,2
+86,9,Nagpur Stall #086,2025-01-01,Medium (8x6 ft),29357,3
+87,9,Nagpur Stall #087,2025-01-01,Medium (8x6 ft),30722,3
+88,9,Nagpur Stall #088,2025-01-01,Medium (8x6 ft),30383,3
+89,9,Nagpur Stall #089,2025-01-01,Medium (8x6 ft),31763,3
+90,9,Nagpur Stall #090,2025-01-01,Large Kiosk (10x8 ft),41737,4
+91,10,Nagpur Stall #091,2025-01-01,Small (6x4 ft),13840,2
+92,10,Nagpur Stall #092,2025-01-01,Large Kiosk (10x8 ft),29037,4
+93,10,Nagpur Stall #093,2025-01-01,Small (6x4 ft),15479,2
+94,10,Nagpur Stall #094,2025-01-01,Large Kiosk (10x8 ft),27298,4
+95,10,Nagpur Stall #095,2025-01-01,Medium (8x6 ft),18493,3
+96,10,Nagpur Stall #096,2025-01-01,Small (6x4 ft),16191,2
+97,10,Nagpur Stall #097,2025-01-01,Large Kiosk (10x8 ft),27718,4
+98,10,Nagpur Stall #098,2025-01-01,Small (6x4 ft),14547,2
+99,10,Nagpur Stall #099,2025-01-01,Medium (8x6 ft),21048,3
+100,10,Nagpur Stall #100,2025-01-01,Large Kiosk (10x8 ft),28511,4
+101,11,Nagpur Stall #101,2025-01-01,Medium (8x6 ft),17878,3
+102,11,Nagpur Stall #102,2025-01-01,Small (6x4 ft),16195,2
+103,11,Nagpur Stall #103,2025-01-01,Medium (8x6 ft),17585,3
+104,11,Nagpur Stall #104,2025-01-01,Small (6x4 ft),15490,2
+105,11,Nagpur Stall #105,2025-01-01,Small (6x4 ft),13982,2
+106,11,Nagpur Stall #106,2025-01-01,Medium (8x6 ft),20248,3
+107,11,Nagpur Stall #107,2025-01-01,Medium (8x6 ft),18424,3
+108,11,Nagpur Stall #108,2025-01-01,Medium (8x6 ft),18475,3
+109,11,Nagpur Stall #109,2025-01-01,Small (6x4 ft),15739,2
+110,11,Nagpur Stall #110,2025-01-01,Medium (8x6 ft),20861,3
+111,12,Nagpur Stall #111,2025-01-01,Medium (8x6 ft),19766,3
+112,12,Nagpur Stall #112,2025-01-01,Small (6x4 ft),14603,2
+113,12,Nagpur Stall #113,2025-01-01,Small (6x4 ft),14231,2
+114,12,Nagpur Stall #114,2025-01-01,Large Kiosk (10x8 ft),26422,4
+115,12,Nagpur Stall #115,2025-01-01,Large Kiosk (10x8 ft),27708,4
+116,12,Nagpur Stall #116,2025-01-01,Medium (8x6 ft),19510,3
+117,12,Nagpur Stall #117,2025-01-01,Medium (8x6 ft),19470,3
+118,12,Nagpur Stall #118,2025-01-01,Small (6x4 ft),15667,2
+119,12,Nagpur Stall #119,2025-01-01,Small (6x4 ft),13572,2
+120,12,Nagpur Stall #120,2025-01-01,Medium (8x6 ft),18240,3

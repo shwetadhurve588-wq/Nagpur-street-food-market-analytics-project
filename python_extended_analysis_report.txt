@@ -1,0 +1,26 @@
+NAGPUR STREET FOOD NETWORK — EXTENDED MODULES REPORT
+====================================================
+
+1. CAPITAL PAYBACK & ROI SUMMARY:
+                 size  stall_count  avg_startup_cost  avg_annual_profit  avg_payback_months  avg_roi_pct
+Large Kiosk (10x8 ft)           24     557603.125000     -351137.958333                 NaN   -63.484545
+      Medium (8x6 ft)           41     329263.512195      -81866.487805         1228.459838   -26.262763
+       Small (6x4 ft)           55     192897.672727      138344.109091           44.866640    68.635212
+
+2. CUSTOMER SEGMENTATION SUMMARY:
+ customer_segment  total_transactions  total_units_purchased  total_revenue  estimated_repeat_rate_pct
+ College Students                4278                 648859       43974160                       74.2
+   Delivery Fleet                 296                  47684        3042990                       60.1
+   Evening Diners                1700                 254217       17132340                       48.3
+Families & Groups                3493                 527611       35991535                       41.8
+  Fitness/Walkers                1734                 183082       12423795                       38.0
+Morning Commuters                2861                 303982       20546185                       52.0
+   Office Workers                2918                 402185       27516550                       68.5
+
+3. INVENTORY SHRINKAGE & WASTAGE LOSS:
+food_type  total_units_sold  total_wasted_units  total_cogs  total_wastage_loss_inr  waste_cost_pct_of_cogs
+ Beverage            384247               19187   4608604.0               230430.20                     5.0
+  Dessert            192728                5772   2312736.0                69382.08                     3.0
+Fast Food            385853               13567  15432450.0               540135.75                     3.5
+     Meal            578321               23114  18702141.0               748085.64                     4.0
+    Snack            826471               20686  12194996.0               304874.90                     2.5

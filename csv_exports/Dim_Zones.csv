@@ -1,0 +1,13 @@
+zone_id,zone_name,zone_type,footfall_level,avg_rent_level
+1,IT Park - Parsodi,Office,High,High
+2,Sitabuldi Main Market,Market,Very High,High
+3,VNIT College Road,College,High,Medium
+4,Futala Lake Promenade,Tourist,Very High,High
+5,Nagpur Railway Hub,Transport Hub,High,Medium
+6,Dharampeth Commercial,Market,High,High
+7,Mihan SEZ Corridor,Office,Medium,Medium
+8,Sadar Bazaar,Market,Medium,Medium
+9,Reshimbagh Grounds,Tourist,Medium,Low
+10,Ramdaspeth Healthcare,Commercial,Medium,Medium
+11,Laxmi Nagar Hub,Residential,Medium,Low
+12,Manewada Ring Road,Residential,Low,Low

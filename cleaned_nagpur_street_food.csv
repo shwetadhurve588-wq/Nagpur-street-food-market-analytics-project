@@ -1,0 +1,175 @@
+stall_id,zone_id,stall_name,opening_date,size,monthly_rent,staff_count,primary_cuisine,regional_cuisine
+1,1,Sitabuldi_Indo-C_01,2025-03-14,Small,12035,2,Indo-Chinese,Indo-Chinese
+2,1,Sitabuldi_North _02,2025-03-29,Medium,13650,3,North Indian,North Indian
+3,1,Sitabuldi_North _03,2025-01-25,Medium,13341,3,North Indian,North Indian
+4,1,Sitabuldi_Mughla_04,2025-01-31,Small,12077,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+5,1,Sitabuldi_South _05,2025-02-03,Small,12126,2,South Indian,South Indian
+6,1,Sitabuldi_Nagpur_06,2025-03-31,Medium,12439,3,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+7,1,Sitabuldi_Mixed _07,2025-03-02,Medium,13523,3,Mixed Street,Mixed Street
+8,1,Sitabuldi_North _08,2025-03-04,Small,10136,2,North Indian,North Indian
+9,1,Sitabuldi_Indo-C_09,2025-01-04,Small,12106,2,Indo-Chinese,Indo-Chinese
+10,1,Sitabuldi_Mahara_10,2025-02-09,Medium,12890,3,Maharashtrian,Maharashtrian
+11,1,Sitabuldi_Mahara_11,2025-01-10,Large,19610,4,Maharashtrian,Maharashtrian
+12,1,Sitabuldi_Bevera_12,2025-03-02,Small,11446,2,Beverages,
+13,1,Sitabuldi_Mughla_13,2025-02-05,Medium,14719,3,Mughlai/Non-Veg,Mughlai/Non-Veg
+14,1,Sitabuldi_Mahara_14,2025-01-05,Small,10338,2,Maharashtrian,Maharashtrian
+15,1,Sitabuldi_Mughla_15,2025-01-05,Medium,12993,3,Mughlai/Non-Veg,Mughlai/Non-Veg
+16,2,Dharampeth_Mahara_01,2025-02-14,Small,11795,2,Maharashtrian,Maharashtrian
+17,2,Dharampeth_Bevera_02,2025-02-18,Small,11982,2,Beverages,
+18,2,Dharampeth_Mixed _03,2025-03-04,Small,10368,2,Mixed Street,Mixed Street
+19,2,Dharampeth_Mixed _04,2025-02-23,Medium,14482,3,Mixed Street,Mixed Street
+20,2,Dharampeth_Indo-C_05,2025-02-11,Small,10556,2,Indo-Chinese,Indo-Chinese
+21,2,Dharampeth_Nagpur_06,2025-03-13,Medium,12625,3,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+22,2,Dharampeth_Bevera_07,2025-03-30,Medium,12968,3,Beverages,
+23,2,Dharampeth_North _08,2025-02-05,Medium,14370,3,North Indian,North Indian
+24,2,Dharampeth_South _09,2025-02-11,Medium,12624,3,South Indian,South Indian
+25,2,Dharampeth_Nagpur_10,2025-02-04,Large,18382,4,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+26,2,Dharampeth_Indo-C_11,2025-03-30,Small,10622,2,Indo-Chinese,Indo-Chinese
+27,2,Dharampeth_Nagpur_12,2025-02-05,Medium,14179,3,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+28,3,Sadar_Nagpur_01,2025-01-04,Small,10505,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+29,3,Sadar_Bevera_02,2025-01-15,Medium,11366,3,Beverages,
+30,3,Sadar_South _03,2025-02-12,Small,10004,2,South Indian,South Indian
+31,3,Sadar_Indo-C_04,2025-02-22,Small,8700,2,Indo-Chinese,Indo-Chinese
+32,3,Sadar_Bevera_05,2025-01-24,Medium,12978,3,Beverages,
+33,3,Sadar_Indo-C_06,2025-02-06,Medium,12613,3,Indo-Chinese,Indo-Chinese
+34,3,Sadar_South _07,2025-03-28,Small,9196,2,South Indian,South Indian
+35,3,Sadar_Indo-C_08,2025-02-27,Large,16561,4,Indo-Chinese,Indo-Chinese
+36,3,Sadar_South _09,2025-02-14,Large,16547,4,South Indian,South Indian
+37,3,Sadar_Bevera_10,2025-03-31,Large,15722,4,Beverages,
+38,3,Sadar_Mughla_11,2025-01-28,Large,14889,4,Mughlai/Non-Veg,Mughlai/Non-Veg
+39,3,Sadar_Bevera_12,2025-01-04,Small,9316,2,Beverages,
+40,3,Sadar_Indo-C_13,2025-03-04,Small,9665,2,Indo-Chinese,Indo-Chinese
+41,4,Itwari_Bevera_01,2025-01-25,Medium,9729,3,Beverages,
+42,4,Itwari_Nagpur_02,2025-03-30,Small,7701,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+43,4,Itwari_South _03,2025-02-28,Medium,9312,3,South Indian,South Indian
+44,4,Itwari_Nagpur_04,2025-01-04,Small,8480,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+45,4,Itwari_Nagpur_05,2025-03-01,Small,8972,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+46,4,Itwari_Indo-C_06,2025-03-29,Large,13024,4,Indo-Chinese,Indo-Chinese
+47,4,Itwari_Indo-C_07,2025-01-03,Small,8379,2,Indo-Chinese,Indo-Chinese
+48,4,Itwari_Bevera_08,2025-02-02,Medium,11190,3,Beverages,
+49,4,Itwari_Bevera_09,2025-01-18,Medium,10733,3,Beverages,
+50,4,Itwari_Mughla_10,2025-03-12,Medium,10139,3,Mughlai/Non-Veg,Mughlai/Non-Veg
+51,4,Itwari_South _11,2025-03-15,Medium,9364,3,South Indian,South Indian
+52,4,Itwari_South _12,2025-01-04,Medium,10599,3,South Indian,South Indian
+53,4,Itwari_Bevera_13,2025-03-09,Small,7703,2,Beverages,
+54,4,Itwari_Nagpur_14,2025-02-22,Small,8396,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+55,5,Medical Squa_Mixed _01,2025-03-24,Medium,9968,3,Mixed Street,Mixed Street
+56,5,Medical Squa_Mahara_02,2025-03-31,Small,7900,2,Maharashtrian,Maharashtrian
+57,5,Medical Squa_South _03,2025-01-08,Large,14260,4,South Indian,South Indian
+58,5,Medical Squa_Nagpur_04,2025-03-02,Small,8946,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+59,5,Medical Squa_Indo-C_05,2025-01-13,Small,7495,2,Indo-Chinese,Indo-Chinese
+60,5,Medical Squa_Nagpur_06,2025-01-10,Large,13612,4,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+61,5,Medical Squa_South _07,2025-01-04,Small,8528,2,South Indian,South Indian
+62,5,Medical Squa_South _08,2025-01-25,Large,14002,4,South Indian,South Indian
+63,5,Medical Squa_Mixed _09,2025-02-08,Small,7607,2,Mixed Street,Mixed Street
+64,5,Medical Squa_North _10,2025-03-31,Medium,9198,3,North Indian,North Indian
+65,5,Medical Squa_Mahara_11,2025-03-24,Large,12686,4,Maharashtrian,Maharashtrian
+66,5,Medical Squa_South _12,2025-02-11,Medium,10510,3,South Indian,South Indian
+67,6,Ramdaspeth_Mixed _01,2025-01-22,Medium,13074,3,Mixed Street,Mixed Street
+68,6,Ramdaspeth_North _02,2025-01-08,Medium,14212,3,North Indian,North Indian
+69,6,Ramdaspeth_North _03,2025-03-18,Medium,13988,3,North Indian,North Indian
+70,6,Ramdaspeth_Mughla_04,2025-01-31,Small,10521,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+71,6,Ramdaspeth_North _05,2025-01-09,Large,17892,4,North Indian,North Indian
+72,6,Ramdaspeth_Bevera_06,2025-01-29,Medium,13386,3,Beverages,
+73,6,Ramdaspeth_Mixed _07,2025-03-03,Medium,12958,3,Mixed Street,Mixed Street
+74,6,Ramdaspeth_Mixed _08,2025-02-19,Small,9989,2,Mixed Street,Mixed Street
+75,6,Ramdaspeth_Indo-C_09,2025-02-16,Small,12012,2,Indo-Chinese,Indo-Chinese
+76,6,Ramdaspeth_Mixed _10,2025-02-07,Large,18828,4,Mixed Street,Mixed Street
+77,6,Ramdaspeth_Nagpur_11,2025-03-02,Small,11156,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+78,7,Sakkardara_Bevera_01,2025-02-02,Small,7842,2,Beverages,
+79,7,Sakkardara_Nagpur_02,2025-01-19,Small,8135,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+80,7,Sakkardara_Mixed _03,2025-03-09,Small,8721,2,Mixed Street,Mixed Street
+81,7,Sakkardara_Mughla_04,2025-02-17,Small,7684,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+82,7,Sakkardara_Mahara_05,2025-01-03,Small,7758,2,Maharashtrian,Maharashtrian
+83,7,Sakkardara_Mughla_06,2025-02-13,Medium,10601,3,Mughlai/Non-Veg,Mughlai/Non-Veg
+84,7,Sakkardara_North _07,2025-01-27,Small,7823,2,North Indian,North Indian
+85,7,Sakkardara_Mahara_08,2025-03-02,Small,8341,2,Maharashtrian,Maharashtrian
+86,7,Sakkardara_Nagpur_09,2025-01-21,Small,8368,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+87,7,Sakkardara_South _10,2025-01-15,Small,7991,2,South Indian,South Indian
+88,8,Manish Nagar_Mixed _01,2025-03-08,Large,14126,4,Mixed Street,Mixed Street
+89,8,Manish Nagar_Mahara_02,2025-01-26,Medium,10886,3,Maharashtrian,Maharashtrian
+90,8,Manish Nagar_Mahara_03,2025-02-28,Medium,11487,3,Maharashtrian,Maharashtrian
+91,8,Manish Nagar_Bevera_04,2025-03-12,Small,8711,2,Beverages,
+92,8,Manish Nagar_Indo-C_05,2025-01-09,Small,8883,2,Indo-Chinese,Indo-Chinese
+93,8,Manish Nagar_Mughla_06,2025-03-10,Small,10493,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+94,8,Manish Nagar_North _07,2025-02-17,Small,9660,2,North Indian,North Indian
+95,8,Manish Nagar_Mahara_08,2025-01-14,Medium,12542,3,Maharashtrian,Maharashtrian
+96,8,Manish Nagar_Mixed _09,2025-01-18,Medium,11575,3,Mixed Street,Mixed Street
+97,8,Manish Nagar_Mahara_10,2025-02-25,Small,9482,2,Maharashtrian,Maharashtrian
+98,8,Manish Nagar_Bevera_11,2025-01-24,Small,10488,2,Beverages,
+99,8,Manish Nagar_Mahara_12,2025-02-28,Medium,11781,3,Maharashtrian,Maharashtrian
+100,9,Pratap Nagar_Nagpur_01,2025-02-18,Small,7752,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+101,9,Pratap Nagar_Indo-C_02,2025-01-17,Medium,9751,3,Indo-Chinese,Indo-Chinese
+102,9,Pratap Nagar_Indo-C_03,2025-01-23,Medium,10310,3,Indo-Chinese,Indo-Chinese
+103,9,Pratap Nagar_North _04,2025-01-17,Medium,9685,3,North Indian,North Indian
+104,9,Pratap Nagar_South _05,2025-03-20,Medium,9209,3,South Indian,South Indian
+105,9,Pratap Nagar_South _06,2025-03-04,Small,7410,2,South Indian,South Indian
+106,9,Pratap Nagar_Indo-C_07,2025-02-18,Small,7372,2,Indo-Chinese,Indo-Chinese
+107,9,Pratap Nagar_Mahara_08,2025-01-24,Medium,9533,3,Maharashtrian,Maharashtrian
+108,9,Pratap Nagar_South _09,2025-02-04,Medium,10475,3,South Indian,South Indian
+109,9,Pratap Nagar_Mixed _10,2025-02-28,Small,8365,2,Mixed Street,Mixed Street
+110,9,Pratap Nagar_Mixed _11,2025-01-05,Large,13680,4,Mixed Street,Mixed Street
+111,9,Pratap Nagar_North _12,2025-02-02,Small,8392,2,North Indian,North Indian
+112,9,Pratap Nagar_South _13,2025-02-05,Medium,10561,3,South Indian,South Indian
+113,10,Nagpur Railw_Indo-C_01,2025-02-13,Small,8667,2,Indo-Chinese,Indo-Chinese
+114,10,Nagpur Railw_Mahara_02,2025-02-10,Medium,10853,3,Maharashtrian,Maharashtrian
+115,10,Nagpur Railw_Bevera_03,2025-01-13,Small,7791,2,Beverages,
+116,10,Nagpur Railw_Bevera_04,2025-02-05,Small,7407,2,Beverages,
+117,10,Nagpur Railw_Mahara_05,2025-01-27,Small,7864,2,Maharashtrian,Maharashtrian
+118,10,Nagpur Railw_South _06,2025-01-08,Small,8673,2,South Indian,South Indian
+119,10,Nagpur Railw_Indo-C_07,2025-03-17,Medium,9890,3,Indo-Chinese,Indo-Chinese
+120,10,Nagpur Railw_Mahara_08,2025-02-06,Small,8026,2,Maharashtrian,Maharashtrian
+121,10,Nagpur Railw_North _09,2025-02-19,Medium,10339,3,North Indian,North Indian
+122,10,Nagpur Railw_Bevera_10,2025-01-25,Medium,9938,3,Beverages,
+123,10,Nagpur Railw_Indo-C_11,2025-02-25,Large,14210,4,Indo-Chinese,Indo-Chinese
+124,10,Nagpur Railw_Nagpur_12,2025-01-31,Medium,9666,3,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+125,10,Nagpur Railw_Mughla_13,2025-03-31,Medium,10192,3,Mughlai/Non-Veg,Mughlai/Non-Veg
+126,10,Nagpur Railw_Indo-C_14,2025-01-13,Small,7507,2,Indo-Chinese,Indo-Chinese
+127,11,Futala Lake_South _01,2025-03-13,Large,14324,4,South Indian,South Indian
+128,11,Futala Lake_Mahara_02,2025-03-25,Large,17005,4,Maharashtrian,Maharashtrian
+129,11,Futala Lake_Nagpur_03,2025-01-13,Medium,11876,3,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+130,11,Futala Lake_Bevera_04,2025-02-23,Medium,11310,3,Beverages,
+131,11,Futala Lake_Mahara_05,2025-02-23,Medium,11072,3,Maharashtrian,Maharashtrian
+132,11,Futala Lake_North _06,2025-01-06,Large,17147,4,North Indian,North Indian
+133,11,Futala Lake_Bevera_07,2025-01-19,Large,15134,4,Beverages,
+134,11,Futala Lake_Indo-C_08,2025-01-18,Small,10102,2,Indo-Chinese,Indo-Chinese
+135,11,Futala Lake_Mahara_09,2025-02-10,Medium,11822,3,Maharashtrian,Maharashtrian
+136,11,Futala Lake_Indo-C_10,2025-03-08,Small,10352,2,Indo-Chinese,Indo-Chinese
+137,11,Futala Lake_Mixed _11,2025-01-09,Medium,11359,3,Mixed Street,Mixed Street
+138,11,Futala Lake_Bevera_12,2025-01-18,Large,16786,4,Beverages,
+139,12,Gandhibagh /_Mughla_01,2025-02-06,Large,13503,4,Mughlai/Non-Veg,Mughlai/Non-Veg
+140,12,Gandhibagh /_Bevera_02,2025-02-24,Medium,10162,3,Beverages,
+141,12,Gandhibagh /_Mughla_03,2025-02-09,Medium,11028,3,Mughlai/Non-Veg,Mughlai/Non-Veg
+142,12,Gandhibagh /_South _04,2025-02-28,Medium,9203,3,South Indian,South Indian
+143,12,Gandhibagh /_Nagpur_05,2025-02-09,Small,7535,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+144,12,Gandhibagh /_South _06,2025-03-05,Medium,9664,3,South Indian,South Indian
+145,12,Gandhibagh /_Indo-C_07,2025-02-08,Small,8761,2,Indo-Chinese,Indo-Chinese
+146,12,Gandhibagh /_Indo-C_08,2025-02-02,Large,11966,4,Indo-Chinese,Indo-Chinese
+147,12,Gandhibagh /_North _09,2025-03-27,Small,8798,2,North Indian,North Indian
+148,12,Gandhibagh /_South _10,2025-01-20,Large,12604,4,South Indian,South Indian
+149,12,Gandhibagh /_Mughla_11,2025-02-19,Small,7615,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+150,12,Gandhibagh /_Mughla_12,2025-02-24,Small,8969,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+151,12,Gandhibagh /_South _13,2025-03-17,Small,8546,2,South Indian,South Indian
+152,13,Wardha Road _Mixed _01,2025-03-18,Large,14220,4,Mixed Street,Mixed Street
+153,13,Wardha Road _Mahara_02,2025-02-06,Medium,11465,3,Maharashtrian,Maharashtrian
+154,13,Wardha Road _South _03,2025-01-29,Small,9080,2,South Indian,South Indian
+155,13,Wardha Road _Mughla_04,2025-01-28,Small,9139,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+156,13,Wardha Road _Indo-C_05,2025-03-26,Small,9177,2,Indo-Chinese,Indo-Chinese
+157,13,Wardha Road _North _06,2025-02-16,Medium,11190,3,North Indian,North Indian
+158,13,Wardha Road _Bevera_07,2025-03-11,Medium,13079,3,Beverages,
+159,13,Wardha Road _Mahara_08,2025-01-31,Large,14298,4,Maharashtrian,Maharashtrian
+160,13,Wardha Road _Mughla_09,2025-02-03,Medium,11195,3,Mughlai/Non-Veg,Mughlai/Non-Veg
+161,13,Wardha Road _North _10,2025-02-19,Medium,13169,3,North Indian,North Indian
+162,13,Wardha Road _North _11,2025-03-28,Medium,11714,3,North Indian,North Indian
+163,14,Hingna / MID_Indo-C_01,2025-01-02,Medium,8327,3,Indo-Chinese,Indo-Chinese
+164,14,Hingna / MID_Indo-C_02,2025-03-23,Small,6695,2,Indo-Chinese,Indo-Chinese
+165,14,Hingna / MID_Bevera_03,2025-02-23,Large,11147,4,Beverages,
+166,14,Hingna / MID_North _04,2025-03-16,Medium,8493,3,North Indian,North Indian
+167,14,Hingna / MID_North _05,2025-01-02,Small,6178,2,North Indian,North Indian
+168,14,Hingna / MID_Nagpur_06,2025-03-07,Small,5874,2,Nagpuri/Vidarbha,Nagpuri/Vidarbha
+169,14,Hingna / MID_Bevera_07,2025-03-14,Medium,7093,3,Beverages,
+170,14,Hingna / MID_North _08,2025-01-04,Medium,7831,3,North Indian,North Indian
+171,14,Hingna / MID_Mughla_09,2025-01-06,Small,6634,2,Mughlai/Non-Veg,Mughlai/Non-Veg
+172,14,Hingna / MID_Bevera_10,2025-02-17,Large,9944,4,Beverages,
+173,14,Hingna / MID_North _11,2025-03-08,Medium,7987,3,North Indian,North Indian
+174,14,Hingna / MID_Mahara_12,2025-02-08,Small,5786,2,Maharashtrian,Maharashtrian

@@ -1,0 +1,13 @@
+month,season,festival_flag,snack_mult,bev_mult,meal_mult
+1,Winter,1,1.1,1.0,1.1
+2,Winter,0,1.1,1.0,1.0
+3,Summer,0,0.9,1.4,1.0
+4,Summer,0,0.9,1.4,1.0
+5,Summer,0,0.9,1.4,1.0
+6,Monsoon,0,1.3,0.8,1.0
+7,Monsoon,0,1.3,0.8,1.0
+8,Monsoon,1,1.3,0.8,1.1
+9,Monsoon,0,1.3,0.8,1.0
+10,Winter,1,1.1,1.0,1.1
+11,Winter,1,1.1,1.0,1.1
+12,Winter,1,1.1,1.0,1.1

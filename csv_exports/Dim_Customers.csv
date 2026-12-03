@@ -1,0 +1,8 @@
+customer_segment,peak_time_slot,avg_ticket_size,repeat_retention_rate_pct,primary_payment_mode
+Office Workers,Lunch (12:00-15:00),High,68.5,UPI/Digital
+College Students,Evening (18:00-22:00),Medium,74.2,UPI/Digital
+Morning Commuters,Breakfast (07:00-11:00),Medium,52.0,Cash / UPI
+Families & Groups,Evening (18:00-22:00),High,41.8,UPI / Card
+Evening Diners,Evening (18:00-22:00),Medium,48.3,UPI/Digital
+Fitness/Walkers,Breakfast (07:00-11:00),Low,38.0,UPI/Digital
+Delivery Fleet,Lunch (12:00-15:00),Low,60.1,App Wallet
